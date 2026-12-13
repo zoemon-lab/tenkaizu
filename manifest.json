@@ -1,0 +1,27 @@
+{
+  "name": "テンカイズ｜立方体の展開図",
+  "short_name": "テンカイズ",
+  "description": "立方体の展開図11種類を一覧にし、スライダーや再生ボタンで組み立てる様子を立体で見せます（ドラッグで向きを変えられる）。クイズは「これは展開図？」（ちがう形は組み立てると面が重なる）、「向かい合う面は？」、「点Aと重なる点は？」、「サイコロ",
+  "id": "/tenkaizu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
